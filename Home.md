@@ -1,5 +1,5 @@
-Welcome to the SENG-371-Group-17 wiki!
-
+#Below is a shortcut to each assignment for Seng 371 
 -[A1](A1)
+-[A2](A2)
 
 
