@@ -1,4 +1,4 @@
-## Below is a shortcut to each assignment for Seng 371 
+### Below is a shortcut to each assignment for Seng 371 
 
 -[A1](A1)    
 -[A2](A2)
