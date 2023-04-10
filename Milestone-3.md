@@ -42,10 +42,10 @@ The existing online payment feature is not up-to-standards. Users have reported 
 ## **Goal 1**
 Improve the login process for the app to increase customer satisfaction and reduce errors.
 
-### Question:
+### Question
 Are users able to complete the login process without errors after the corrective actions have been implemented?
 
-### Metrics:
+### Metrics
 - Number of error messages generated during the login process.
 - Time required to complete the login process.
 - Number of users who complete the registration process successfully.
@@ -53,12 +53,12 @@ Are users able to complete the login process without errors after the corrective
 ## **Goal 2**
 Implement the required functionality for users to be able to send and receive e-transfers.
 
-### Questions:
+### Questions
 - How secure are the e-transfers? 
 - What is the impact of an e-transfer that is entered incorrectly and then sent?
 - Can an e-transfer be intercepted or changed during transmission? Are the transfers verified before, during, or after completion? 
 
-### Metrics:
+### Metrics
 - Frequency of failed transfers.
 - Amount of funds that can be transferred without higher level verification.
 - Number of transfers to the same recipient within a one week period.
@@ -67,13 +67,13 @@ Implement the required functionality for users to be able to send and receive e-
 ## **Goal 3**
 Implement the required functionality for users to view transaction history for their accounts.
 
-### Questions:
+### Questions
 - How often does the transaction history update?
 - How accurate is the transaction information?
 - Can a falsified transaction be injected?
 - Can a transaction be removed from the transaction history?
 
-### Metrics:
+### Metrics
 - Number of transactions.
 - The accuracy of time for each transaction.
 - Complete security for each transaction history message.
@@ -82,14 +82,14 @@ Implement the required functionality for users to view transaction history for t
 ## **Goal 4**
 Apply software self-adaptation to improve security measures.
 
-### Questions:
+### Questions
 - How to determine if a user is high risk?
 - How frequently do false positives occur?
 - How frequently do false negatives occur?
 - What actions should be taken against high risk users?
 - How much trust should be afforded to low risk users?
 
-### Metrics:
+### Metrics
 - Number of login attempts.
 - Error messages.
 - User’s previous pattern of behavior. 
@@ -99,13 +99,13 @@ Apply software self-adaptation to improve security measures.
 ## **Goal 5**
 Using the SWIFT protocol for financial messages, implement an online payment feature to allow users to pay electronically.
 
-### Questions:
+### Questions
 - How long do transactions take?
 - What will the availability of this feature be?
 - How quick-to-learn will this feature be for new users?
 - How secure should the system be?
 
-### Metrics:
+### Metrics
 - Reduced likelihood of failed transactions.
 - Transactions should typically take less than 5 seconds to perform.
 - The system must be available for 99.99% of the time since such features are time critical.
