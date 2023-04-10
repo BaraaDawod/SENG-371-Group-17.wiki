@@ -1,6 +1,6 @@
 # Client Contributions
 
-## Request for Proposal (RFP)
+## Request for Changes in Requirements Document (RD)
 
 # Developer Contributions
 
