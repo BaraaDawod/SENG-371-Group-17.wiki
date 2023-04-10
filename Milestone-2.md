@@ -1,7 +1,7 @@
 # Client Contributions
 
-## Request for Proposal (RFP)
-[A2_ Request for Changes to RD.pdf](https://github.com/BaraaDawod/SENG-371-Group-17/files/10894515/A2_.Request.for.Changes.to.RD.pdf)
+## Request for Changes in Requirements Document (RD)
+[Request for Changes to RD](https://github.com/BaraaDawod/SENG-371-Group-17/files/10894515/A2_.Request.for.Changes.to.RD.pdf)
 
 # Developer Contributions
 
