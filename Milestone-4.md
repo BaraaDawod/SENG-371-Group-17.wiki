@@ -1,16 +1,14 @@
-# Milestone 4
+# Client Contributions
 
-## Client Contributions
+## Request for Proposal (RFP)
 
-### Request for Proposal (RFP)
+# Developer Contributions
 
-## Developer Contributions
+## Requirements Document (RD)
 
-### Requirements Document (RD)
+## System Architecture (High-Level/Mental Model)
 
-### System Architecture (High-Level/Mental Model)
+## Software Self-Adaptation
 
-### Software Self-Adaptation
-
-### CI/CD Pipeline 
+## CI/CD Pipeline 
 
