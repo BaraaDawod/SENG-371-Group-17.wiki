@@ -1,17 +1,20 @@
+# Client Contributions
 
-RFP: [SENG371 RFP for Group 18.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712383/SENG371.RFP.for.Group.18.pdf)
+## Request for Proposal (RFP)
+[SENG371 RFP for Group 18.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712383/SENG371.RFP.for.Group.18.pdf)
 
-RD:  [Group 17 RD 1.0.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712599/Group.17.RD.1.0.pdf)
+# Developer Contributions
 
-Software Self Adaptation: [A1_ Software Self Adaptation.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712491/A1_.Software.Self.Adaptation.pdf)
+## Requirements Document (RD)
+[Group 17 RD 1.0.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712599/Group.17.RD.1.0.pdf)
 
-Architecture: 
-
+## System Architecture (High-Level/Mental Model)
 ![Architecture](https://user-images.githubusercontent.com/86858743/218237899-9b6b155c-dba4-43cc-8c0b-ca5a8831160d.jpg)
 
+## Software Self-Adaptation
+[A1_ Software Self Adaptation.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712491/A1_.Software.Self.Adaptation.pdf)
 
-UI: 
-
+## User Interface
 ![1](https://user-images.githubusercontent.com/86858743/218236532-b061e6be-ee0c-4d7b-9694-154b141828e3.PNG)
 
 ![2](https://user-images.githubusercontent.com/86858743/218236533-bdde2456-ed18-4fa4-b9bd-886582c1839b.PNG)
