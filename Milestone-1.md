@@ -1,7 +1,7 @@
 # Client Contributions
 
 ## Request for Proposal (RFP)
-[SENG371 RFP for Group 18.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712383/SENG371.RFP.for.Group.18.pdf)
+[Request for Proposal (RFP) 1.4](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712383/SENG371.RFP.for.Group.18.pdf)
 
 # Developer Contributions
 
