@@ -6,7 +6,7 @@
 # Developer Contributions
 
 ## Requirements Document (RD)
-[Group 17 RD 2.0.pdf](https://github.com/BaraaDawod/SENG-371-Group-17/files/10895001/Group.17.RD.2.0.pdf)  
+[Requirements Document (RD) 2.0](https://github.com/BaraaDawod/SENG-371-Group-17/files/10895001/Group.17.RD.2.0.pdf)  
 
 ## System Architecture (High-Level/Mental Model)
 ![image](https://user-images.githubusercontent.com/86858743/223018094-91fed563-6ab0-4038-8415-f69de52a146e.png)
