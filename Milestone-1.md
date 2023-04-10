@@ -12,7 +12,7 @@
 ![Architecture](https://user-images.githubusercontent.com/86858743/218237899-9b6b155c-dba4-43cc-8c0b-ca5a8831160d.jpg)
 
 ## Software Self-Adaptation
-[A1_ Software Self Adaptation.pdf](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712491/A1_.Software.Self.Adaptation.pdf)
+[Software Self-Adaptation](https://github.com/ShayVanPelt/SENG-371-Group-17/files/10712491/A1_.Software.Self.Adaptation.pdf)
 
 ## User Interface
 ![1](https://user-images.githubusercontent.com/86858743/218236532-b061e6be-ee0c-4d7b-9694-154b141828e3.PNG)
